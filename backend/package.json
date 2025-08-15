@@ -9,6 +9,10 @@
         "build": "tsc",
         "prisma:init": "npx prisma init",
         "prisma:generate": "npx prisma generate",
+        "prisma:seed": "ts-node prisma/seed.ts",
+        "prisma:migrate": "npx prisma migrate dev",
+        "prisma:reset": "npx prisma migrate reset",
+        "prisma:studio": "npx prisma studio",
         "start:prod": "npm run build && npm start",
         "test": "jest" 
     },
